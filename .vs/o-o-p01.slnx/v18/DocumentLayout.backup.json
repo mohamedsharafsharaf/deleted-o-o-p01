@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Karem Salman\\Desktop\\Mohamed\\task\\o-o-p01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96DFEC46-ED4C-4541-A6EB-F0F508A70B4A}|o-o-p01\\o-o-p01.csproj|c:\\users\\karem salman\\desktop\\mohamed\\task\\o-o-p01\\o-o-p01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96DFEC46-ED4C-4541-A6EB-F0F508A70B4A}|o-o-p01\\o-o-p01.csproj|solutionrelative:o-o-p01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96DFEC46-ED4C-4541-A6EB-F0F508A70B4A}|o-o-p01\\o-o-p01.csproj|c:\\users\\karem salman\\desktop\\mohamed\\task\\o-o-p01\\o-o-p01\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96DFEC46-ED4C-4541-A6EB-F0F508A70B4A}|o-o-p01\\o-o-p01.csproj|solutionrelative:o-o-p01\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "C:\\Users\\Karem Salman\\Desktop\\Mohamed\\task\\o-o-p01\\o-o-p01\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "o-o-p01\\DeliveryAddress.cs",
+              "ToolTip": "C:\\Users\\Karem Salman\\Desktop\\Mohamed\\task\\o-o-p01\\o-o-p01\\DeliveryAddress.cs",
+              "RelativeToolTip": "o-o-p01\\DeliveryAddress.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T14:53:29.673Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Karem Salman\\Desktop\\Mohamed\\task\\o-o-p01\\o-o-p01\\Program.cs",
+              "RelativeDocumentMoniker": "o-o-p01\\Program.cs",
+              "ToolTip": "C:\\Users\\Karem Salman\\Desktop\\Mohamed\\task\\o-o-p01\\o-o-p01\\Program.cs*",
+              "RelativeToolTip": "o-o-p01\\Program.cs*",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwCYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T14:21:16.147Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
